@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ratel</title>
+<meta name="apple-mobile-web-app-title" content="Ratel">
+<meta name="theme-color" content="#000000">
+<link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1a0Qq89wU0P-mbgpO3VtXs1PWuiA21hyO">
+<link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1a0Qq89wU0P-mbgpO3VtXs1PWuiA21hyO">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+body{margin:0;background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;text-align:center;padding:30px 20px}
+img{width:160px;height:160px;border-radius:34px}
+h1{font-size:24px;margin:18px 0 6px}
+a.b{display:block;max-width:360px;margin:22px auto;padding:16px;border-radius:12px;background:#2e7d32;color:#fff;font-size:18px;font-weight:bold;text-decoration:none}
+.box{background:#1a1a1a;border-radius:12px;padding:14px;max-width:400px;margin:20px auto;text-align:left;font-size:15px;line-height:1.6}
+</style></head><body>
+<img src="https://lh3.googleusercontent.com/d/1a0Qq89wU0P-mbgpO3VtXs1PWuiA21hyO" alt="Ratel">
+<h1>Ratel Deals</h1>
+<a class="b" id="go" href="https://script.google.com/a/macros/erarite.com/s/AKfycbz_ggb4jA_IswQRAQPSddBPP29t0nwTBnlCzUjuQ5QiFuCCOFSWP-xF85-8x5tqpGAxWg/exec">Open Ratel Deals</a>
+<div class="box"><b>Put it on your home screen:</b><br>
+iPhone (Safari): tap <b>Share</b>, then <b>Add to Home Screen</b>.<br>
+Android (Chrome): tap the 3 dots, then <b>Add to Home screen</b>.<br>
+Sign in with your @erarite.com Google account.</div>
+<script>
+var APP = document.getElementById('go').href;
+if (/[?&]go=1/.test(location.search)) { location.replace(APP); }
+else { try { history.replaceState(null, '', location.pathname + '?go=1'); } catch (e) {} }
+</script>
+</body></html>
